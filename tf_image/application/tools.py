@@ -40,6 +40,7 @@ def random_augmentations(image, augmentation_config: AugmentationConfig, bboxes=
     return image
 
 
+@tf.function
 @convert_type
 def _random_augmentations(image, bboxes, augmentation_config: AugmentationConfig, prob_demanding_ops: float):
     @tf.function

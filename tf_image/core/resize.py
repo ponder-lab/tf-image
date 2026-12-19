@@ -1,6 +1,7 @@
 import tensorflow as tf
 
 
+@tf.function
 def random_resize_pad(images, height, width):
     methods = {
         0: lambda: tf.image.resize_with_pad(images, height, width, method=tf.image.ResizeMethod.NEAREST_NEIGHBOR),
