@@ -3,6 +3,7 @@ import tensorflow as tf
 from tf_image.core.convert_type_decorator import convert_type
 
 
+@tf.function
 @convert_type
 def random_erasing(image, max_area=0.1, erased_value=0):
     """
